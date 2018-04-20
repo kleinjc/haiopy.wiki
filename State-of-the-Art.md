@@ -4,3 +4,18 @@
 * http://www.acoular.org/ (beamforming)
 * https://github.com/brian-team (neuronal networks)
 * ..
+
+### Rostock
+* https://github.com/sfstoolbox/sfs-python : Numerical simulation of sound fields from sound field synthesis. Also includes general acoustics, e.g. green's function, sources, room models (modal,
+mirror sources)
+* https://github.com/spatialaudio/sfa-numpy : Toolbox for spherical harmonics and microphone arrays.
+* Several smaller projects on https://github.com/spatialaudio
+
+#### Lectures using Jupyter notebooks
+* https://github.com/spatialaudio/digital-signal-processing-lecture
+* https://github.com/spatialaudio/signals-and-systems-lecture
+* 
+https://github.com/spatialaudio/selected-topics-in-audio-signal-processing-lecture
+* https://github.com/spatialaudio/communication-acoustics-exercises
+* 
+https://github.com/spatialaudio/selected-topics-in-audio-signal-processing-exercises
