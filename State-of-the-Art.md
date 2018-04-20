@@ -6,6 +6,9 @@
 * https://github.com/brian-team (neuronal networks)
 * ..
 
+### Non-Python
+* [ITA-Toolbox](http://www.ita-toolbox.org)
+
 ### Rostock
 * https://github.com/sfstoolbox/sfs-python : Numerical simulation of sound fields from sound field synthesis. Also includes general acoustics, e.g. green's function, sources, room models (modal,
 mirror sources)
