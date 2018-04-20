@@ -1,5 +1,5 @@
 # Task
-We wanna define guidelines for the development. This project should not become as messy as the Matlab toolbox. Let's avoid the *toolbox effect* [MBE].
+We need to define guidelines for the development.
 
 # Guidelines Ideas
 * UML class diagrams for class design
