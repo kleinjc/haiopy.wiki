@@ -1,3 +1,4 @@
+### General
 * https://github.com/LCAV/pyroomacoustics (room simulation)
 * https://github.com/python-acoustics/python-acoustics (quite a lot, Chalmers and someone from Spain?)
 * https://github.com/SiggiGue/pyfilterbank (filters)
@@ -12,10 +13,8 @@ mirror sources)
 * Several smaller projects on https://github.com/spatialaudio
 
 #### Lectures using Jupyter notebooks
-* https://github.com/spatialaudio/digital-signal-processing-lecture
-* https://github.com/spatialaudio/signals-and-systems-lecture
-* 
-https://github.com/spatialaudio/selected-topics-in-audio-signal-processing-lecture
-* https://github.com/spatialaudio/communication-acoustics-exercises
-* 
-https://github.com/spatialaudio/selected-topics-in-audio-signal-processing-exercises
+* [digital-signal-processing-lecture](https://github.com/spatialaudio/digital-signal-processing-lecture)
+* [signals-and-systems-lecture](https://github.com/spatialaudio/signals-and-systems-lecture)
+* [selected-topics-in-audio-signal-processing-lecture](https://github.com/spatialaudio/selected-topics-in-audio-signal-processing-lecture)
+* [communication-acoustics-exercises](https://github.com/spatialaudio/communication-acoustics-exercises)
+* [selected-topics-in-audio-signal-processing-exercises](https://github.com/spatialaudio/selected-topics-in-audio-signal-processing-exercises)
