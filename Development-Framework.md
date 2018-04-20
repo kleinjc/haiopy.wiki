@@ -24,3 +24,5 @@ For a larger collaboration we might wanna use some collaborative software develo
 
 ### Testing
 * pytest
+* unittest
+* nosetests
