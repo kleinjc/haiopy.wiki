@@ -4,6 +4,7 @@
 * https://github.com/SiggiGue/pyfilterbank (filters)
 * http://www.acoular.org/ (beamforming)
 * https://github.com/brian-team (neuronal networks)
+* https://github.com/bambooeater/audiotools
 * ..
 
 ### Non-Python
