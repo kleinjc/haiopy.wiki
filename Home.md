@@ -9,3 +9,4 @@
 
 ### General
 * [Python](wiki/Python)
+* [UML](wiki/UML)
