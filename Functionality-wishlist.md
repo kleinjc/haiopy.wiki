@@ -5,4 +5,4 @@ I would like to use haiopy to ...
 - run an acoustic measurement and plot the result in time and frequency domain
 - run an automated measurement and export results as %my_favorite_file_format_here% files
 - load, manipulate and export sound files / measurement result files
-- easily share what I have done and how I conducted so everyone can retrace and rerun it
+- easily share what I have done and how I conducted this so everyone can retrace and rerun it
