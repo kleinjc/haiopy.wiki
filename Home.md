@@ -4,7 +4,6 @@ This wiki is supposed to be used for idea aggregation. For actual planning purpo
 
 ### haiopy Related
 * [Concept](wiki/Concept)
-* [Functionality Suggestions](wiki/Functionality-Suggestions)
 * [Development Guidelines](wiki/Development-Guidelines)
 * [Development Framework](wiki/Development-Framework)
 * [Licenses](wiki/Licenses)
