@@ -2,7 +2,8 @@
 
 This wiki is supposed to be used for idea aggregation. For actual planning purposes please have a look at the [project board](https://github.com/kleinjc/haiopy/projects/1).
 
-### haiopy Related
+### Project Organization
+* [Strategy](wiki/Strategy)
 * [Concept](wiki/Concept)
 * [Development Guidelines](wiki/Development-Guidelines)
 * [Development Framework](wiki/Development-Framework)
