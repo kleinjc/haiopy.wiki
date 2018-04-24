@@ -4,6 +4,6 @@
 
 
 # Coding Guidelines
-* PEP8 https://legacy.python.org/dev/peps/pep-0008/
+* [PEP8](https://legacy.python.org/dev/peps/pep-0008/)
 * (Enforced) documentation
 * (Enforced) functional (!) tests for each function
