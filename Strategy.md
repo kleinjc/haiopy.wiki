@@ -1,7 +1,7 @@
 **The naive plan...**
 
 # Phase 1 (Data Types)
-1. Have a look at existing code (cf. [existing projects](./../../wiki/Existing-Projects))
+1. Have a look at existing code (cf. [existing projects](Existing-Projects)
 2. Compile lists good and bad things about existing solutions
 3. Compile list of required data types
 4. From research and requirement list define data types
