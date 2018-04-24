@@ -8,7 +8,8 @@
 * ..
 
 ### Non-Python
-* [ITA-Toolbox](http://www.ita-toolbox.org)
+* [ITA-Toolbox](http://www.ita-toolbox.org) for Matlab
+* [ITACoreLibs](http://git.rwth-aachen.de/ita/itacorelibs) for C++
 
 ### Rostock
 * https://github.com/sfstoolbox/sfs-python : Numerical simulation of sound fields from sound field synthesis. Also includes general acoustics, e.g. green's function, sources, room models (modal,
