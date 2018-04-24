@@ -9,8 +9,9 @@ This wiki is supposed to be used for idea aggregation. For actual planning purpo
 * [Development Framework](wiki/Development-Framework)
 * [Licenses](wiki/Licenses)
 
-### Research
-* [State of the Art](wiki/State-of-the-Art)
+### State of the Art
+* [Existing Projects](wiki/Existing-Projects)
+* [Lecture Examples](wiki/Lecture-Examples)
 
 ### General
 * [Python](wiki/Python)
