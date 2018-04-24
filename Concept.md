@@ -1,19 +1,34 @@
-# Task
-Well... define a actual concept for the toolbox.   
+# Concept Outline
+* Core module
+* Additional functionality module (or in core?)
+* All other functionality in separate modules (community)
 
-* What do we want to achieve?
-* What should be part of the toolbox?
+## Core
+* Data type definition(s)
+* Import/export functionality
 
-# Keywords
-open research, reproducible research, cooperation, modular structure, documented code, clean organization 
+### Data types
+* Audio data
+* Coordinates/Orientation
+* ...
 
-# Concept Suggestions
-* Definition of just a convention/data type for audio in Python? Everything else is part of other modules
-* Data Type + basic functionality (playback/recording, signal processing)
+### Import/export
+* wav
+* sofa
+* daff
+* itaAudio
+* ...
 
-# General suggestions (Spors)
-* Create a (publicly visible) concept for the Toolbox: What should be part of it? Structure? Data types? etc.
-* For the community to contribute don't assign the project to one institution or individual. Put it on github, write documentations, README etc.
-* Use a very open license, e.g. MIT.
-* Stick to programming standards. PEP8, documentation with sphinx (exsample: http://sfstoolbox.org/en/2.9.0/), online on readthedocs, PIP (python package index), branching/pull requests/code reviews, etc.
-* unit tests, Rostock is trying out pytest, looks good so far.
+## Additional functionality
+* Audio IO (Hardware)
+* Basic DSP
+
+### Audio IO
+* Backends according to system
+* Frontend (control functions), same for all systems
+
+### Basic DSP
+* FFT/IFFT
+* Window
+* Filter
+* ...
