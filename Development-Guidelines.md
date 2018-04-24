@@ -1,12 +1,9 @@
-# Task
-We need to define guidelines for the development.
+# Organizational Guidelines
+* All development on separate development branches
+* Small core group controls and **reviews** merges
 
-# Guidelines Ideas
-* UML class diagrams for class design
+
+# Coding Guidelines
+* PEP8 https://legacy.python.org/dev/peps/pep-0008/
 * (Enforced) documentation
 * (Enforced) functional (!) tests for each function
-* Only project owner(s) can merge to master branch
-* Use the pull/merge request functionality provided by GitHub/GitLab
-* PEP8 https://legacy.python.org/dev/peps/pep-0008/
-
-# Guidelines
