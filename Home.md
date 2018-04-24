@@ -1,6 +1,6 @@
 # haiopy wiki
 
-This wiki is supposed to be used for idea aggregation. For actual planning purposes please have a look at the [project board](https://github.com/kleinjc/haiopy/projects/1).
+This wiki is supposed to be used for idea aggregation and concept layout. For time planning and tasks please have a look at the [project board](https://github.com/kleinjc/haiopy/projects/1).
 
 ### Project Organization
 * [Strategy](wiki/Strategy)
