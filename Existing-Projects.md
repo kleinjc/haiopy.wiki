@@ -5,6 +5,7 @@
 * http://www.acoular.org/ (beamforming)
 * https://github.com/brian-team (neuronal networks)
 * https://github.com/bambooeater/audiotools
+* https://github.com/IoSR-Surrey/untwist (audio source separation, but includes also things like loudness calculation and an auditory filterbank)
 * ..
 
 ### Non-Python
