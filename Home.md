@@ -11,7 +11,7 @@ This wiki is supposed to be used for idea aggregation and concept layout. For ti
 
 ### State of the Art
 * [List of Existing Projects](wiki/List-of-Existing-Projects)
-* [Discussion of Existing Projects](wiki/Dissussion-of-Existing-Projects)
+* [Discussion of Existing Projects](wiki/Disscussion-of-Existing-Projects)
 * [Lecture Examples](wiki/Lecture-Examples)
 
 ### General
