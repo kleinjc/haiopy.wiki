@@ -3,8 +3,9 @@
 # Phase 1 (Data Types)
 1. Have a look at existing code (cf. [existing projects](Existing-Projects)
 2. Compile lists good and bad things about existing solutions
-3. Compile list of required data types
-4.1 Form **small** group of developers defining the data type based on the research
+3. Compile list of required data types  
+4. Data types  
+4.1 Form **small** group of developers defining the data type based on the research  
 4.2 Define data types
 5. Write import/export functions
 6. Finish documentation
