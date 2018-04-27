@@ -4,7 +4,8 @@
 1. Have a look at existing code (cf. [existing projects](Existing-Projects)
 2. Compile lists good and bad things about existing solutions
 3. Compile list of required data types
-4. From research and requirement list define data types
+4.1 Form **small** group of developers defining the data type based on the research
+4.2 Define data types
 5. Write import/export functions
 6. Finish documentation
 7. Code review
