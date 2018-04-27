@@ -1,4 +1,5 @@
-### General
+# Python
+
 * https://github.com/LCAV/pyroomacoustics (room simulation)
 * https://github.com/python-acoustics/python-acoustics (quite a lot, Chalmers, Spain?)
 * https://github.com/SiggiGue/pyfilterbank (filters)
@@ -7,13 +8,13 @@
 * https://github.com/bambooeater/audiotools
 * https://github.com/IoSR-Surrey/untwist (audio source separation, but includes also things like loudness calculation and an auditory filterbank)
 * ..
-
-### Non-Python
-* [ITA-Toolbox](http://www.ita-toolbox.org) for Matlab
-* [ITACoreLibs](http://git.rwth-aachen.de/ita/itacorelibs) for C++
-
 ### Rostock
 * https://github.com/sfstoolbox/sfs-python : Numerical simulation of sound fields from sound field synthesis. Also includes general acoustics, e.g. green's function, sources, room models (modal,
 mirror sources)
 * https://github.com/spatialaudio/sfa-numpy : Toolbox for spherical harmonics and microphone arrays.
 * Several smaller projects on https://github.com/spatialaudio
+
+
+# Non-Python
+* [ITA-Toolbox](http://www.ita-toolbox.org) for Matlab
+* [ITACoreLibs](http://git.rwth-aachen.de/ita/itacorelibs) for C++
