@@ -10,7 +10,8 @@ This wiki is supposed to be used for idea aggregation and concept layout. For ti
 * [Licenses](wiki/Licenses)
 
 ### State of the Art
-* [Existing Projects](wiki/Existing-Projects)
+* [List of Existing Projects](wiki/Existing-Projects)
+* [Discussion of Existing Projects](wiki/Diss-Existing-Projects)
 * [Lecture Examples](wiki/Lecture-Examples)
 
 ### General
