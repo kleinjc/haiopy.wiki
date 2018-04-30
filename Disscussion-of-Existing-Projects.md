@@ -11,7 +11,7 @@
  * scipy
 ### Good
  * Simple interface for room acoustics simulation
- * Multiple receiver positions
+ * Multiple receiver positions / array processing support
  * Plotting capabilities included
 ### Bad
  * Supports only image source model
