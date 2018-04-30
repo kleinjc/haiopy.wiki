@@ -12,6 +12,7 @@
 ### Good
  * Simple interface for room acoustics simulation
  * Multiple receiver positions / array processing support
+ * Claims arbitrary polygons, but which supported formats?
  * Plotting capabilities included
 ### Bad
  * Supports only image source model
