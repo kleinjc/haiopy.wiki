@@ -14,6 +14,7 @@
  * Multiple receiver positions / array processing support
  * Claims arbitrary polygons, but which supported formats?
  * Plotting capabilities included
+ * Impressive and exemplary notebook demo
 ### Bad
  * Supports only image source model
 
@@ -23,7 +24,8 @@
 ### Dependencies
  * DSP Toolbox
 ### Good
-* Audio data type with appropriate methods
-* Meta data in audio data type (coordinates, processing information)
+ * Audio data type with appropriate methods
+ * Meta data in audio data type (coordinates, processing information)
+ * Extensive recording and steady-state measurement capabilities
 ### Bad
 * Lots of overhead when working with signals
