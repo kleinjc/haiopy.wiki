@@ -13,6 +13,7 @@
  * Simple interface for room acoustics simulation
  * Multiple receiver positions / array processing support
  * Claims arbitrary polygons, but which supported formats?
+    - @fakufaku : this is a good point. At this point we don't support any standard format. I just learned about them. Provided time, it would be nice to add support. I'm open to suggestions
  * Plotting capabilities included
  * Impressive and exemplary notebook demo
 ### Bad
