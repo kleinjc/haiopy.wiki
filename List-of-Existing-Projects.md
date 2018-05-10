@@ -8,7 +8,10 @@
 * https://github.com/bambooeater/audiotools
 * https://github.com/IoSR-Surrey/untwist (audio source separation, but includes also things like loudness calculation and an auditory filterbank)
 * https://github.com/tyiannak/pyAudioAnalysis
-* ..
+* https://people.csail.mit.edu/hubert/pyaudio/ (Python bindings for PortAudio)
+* https://pypi.org/project/PyAudio/ (Python bindings for PortAudio)
+* https://github.com/AllenDowney/ThinkDSP (class for unidimensional sampled signals)
+ ..
 ### Rostock
 * https://github.com/sfstoolbox/sfs-python : Numerical simulation of sound fields from sound field synthesis. Also includes general acoustics, e.g. green's function, sources, room models (modal,
 mirror sources)
