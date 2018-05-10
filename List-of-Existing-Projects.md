@@ -13,6 +13,7 @@
 * http://www.speech.kth.se/snack/ (has a sound class and several sound related functions)
 * https://github.com/AllenDowney/ThinkDSP (class for unidimensional sampled signals)
 * https://github.com/rabitt/pysox (Python wrapper around SoX, the Swiss Army knife of sound processing programs)
+
  ..
 
 ### Rostock
