@@ -13,8 +13,7 @@
 * http://www.speech.kth.se/snack/ (has a sound class and several sound related functions)
 * https://github.com/AllenDowney/ThinkDSP (class for unidimensional sampled signals)
 * https://github.com/rabitt/pysox (Python wrapper around SoX, the Swiss Army knife of sound processing programs)
-
- ..
+* ..
 
 ### Rostock
 * https://github.com/sfstoolbox/sfs-python : Numerical simulation of sound fields from sound field synthesis. Also includes general acoustics, e.g. green's function, sources, room models (modal,
