@@ -4,7 +4,7 @@
 2. Usage should leave import control, invoked dependencies and complexity at user's discretion.
 3. Community projects should be integrated seemingless and extend haiopy in a meaningful way.
 4. Use case driven design should be applied (see [haiopy use cases](Use-Cases))
-
+5. The decision to use haiopy should be motivated by the expression 'hey cool, I can do this with haiopy'.
 
 # Concept Outline [ draft #1 ]
 
@@ -33,6 +33,7 @@ Remaining points from initial draft:
 * Plots for base data (or in separate visualization module?)
 * Psychoacoustics
 * Grids
+* Calibration support
 
 ### File Import/Export module
 * wav
