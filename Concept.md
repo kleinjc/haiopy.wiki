@@ -3,7 +3,7 @@
 1. The project haiopy should be lightweight and powerful at the same time.
 2. Usage should leave import control, invoked dependencies and complexity at user's discretion.
 3. Community projects should be integrated seemingless and extend haiopy in a meaningful way.
-4. Use case driven design should be applied (see haiopy use cases)
+4. Use case driven design should be applied (see [haiopy use cases](Use-Cases))
 
 # Concept Outline [ draft #1 ]
 
