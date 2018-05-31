@@ -31,6 +31,7 @@ Remaining points from initial draft:
 * Sophisticated data manipulation (operators, windowing)
 * Audio signal funktion Generators (swept sines, etc)
 * Plots for base data (or in separate visualization module?)
+* Psychoacoustics
 
 ### File Import/Export module
 * wav
