@@ -8,6 +8,7 @@ This wiki is supposed to be used for idea aggregation and concept layout. For ti
 * [Development Guidelines](wiki/Development-Guidelines)
 * [Development Framework](wiki/Development-Framework)
 * [Licenses](wiki/Licenses)
+* [Use cases](wiki/Use-Cases)
 
 ### State of the Art
 * [List of Existing Projects](wiki/List-of-Existing-Projects)
