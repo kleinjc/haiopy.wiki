@@ -32,6 +32,7 @@ Remaining points from initial draft:
 * Audio signal funktion Generators (swept sines, etc)
 * Plots for base data (or in separate visualization module?)
 * Psychoacoustics
+* Grids
 
 ### File Import/Export module
 * wav
