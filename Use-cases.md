@@ -1,4 +1,11 @@
-# Functionality wishlist
+# Measurements
+
+1. Measure transfer function from a device
+2. Measure and evaluate Room IR
+3. Record and process data on a remote device
+4. Load and transform acoustic data
+
+## Functionality wishlist
 
 I would like to use haiopy to ...
 
