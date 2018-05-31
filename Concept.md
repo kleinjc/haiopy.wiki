@@ -5,6 +5,7 @@
 3. Community projects should be integrated seemingless and extend haiopy in a meaningful way.
 4. Use case driven design should be applied (see [haiopy use cases](Use-Cases))
 
+
 # Concept Outline [ draft #1 ]
 
 1. Base module (data types; no dependencies)
@@ -27,20 +28,22 @@ Remaining points from initial draft:
 
 ### Core module
 * Data transforms (domains)
-* Sophisticated data manipulation (operators)
+* Sophisticated data manipulation (operators, windowing)
+* Audio signal funktion Generators (swept sines, etc)
+* Plots for base data (or in separate visualization module?)
 
 ### File Import/Export module
 * wav
 * flac
 * sofa
 * daff
-* itaAudi
+* itaAudio
 * OpenMAT
 * Geometry formats
 
 ### Audio I/O module
 * Backends according to system
-* Frontend (control functions), same for all systems
+* Frontend (control functions, platform independent)
 * Network support?
 
 ### DSP module
