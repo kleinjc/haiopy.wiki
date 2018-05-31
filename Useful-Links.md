@@ -3,3 +3,4 @@
 * https://www.scipy.org/
 * http://jupyter.org/
 * https://readthedocs.org/
+* http://docs.python-guide.org/en/latest
